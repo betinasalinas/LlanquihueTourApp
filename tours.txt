@@ -1,0 +1,10 @@
+Isla Huar;aventura;12000
+Volcan Osorno;aventura;8500
+Ruta del Salmon;gastronomico;15000
+Puerto Varas Cultural;cultural;6000
+Osorno Musical;cultural;7500
+Cascada Kayak;aventura;11000
+Cata de Salmon;gastronomico;18000
+Lago Llanquihue;lacustre;9500
+Tour Chiloe;cultural;20000
+Sendero Cerro;aventura;5000
